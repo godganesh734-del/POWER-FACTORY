@@ -20,12 +20,14 @@
             borderDark: '#282830',
             muted: '#8888a0',
             white: '#fafafa',
-            cyan: '#00e5ff',
-            cyanDk: '#0099cc',
+            // Updated brand colors: Industrial Orange / Amber Gold
+            brand: '#FF6B00',
+            brandDk: '#E65100',
+            brandGlow: 'rgba(255, 107, 0, 0.35)',
+            brandSoft: 'rgba(255, 107, 0, 0.08)',
+            brandBorder: 'rgba(255, 107, 0, 0.2)',
             red: '#ff1744',
             redDk: '#cc0033',
-            purple: '#7c4dff',
-            cyanGlow: 'rgba(0, 229, 255, 0.35)',
             redGlow: 'rgba(255, 23, 68, 0.3)',
           },
           fontFamily: {
@@ -33,12 +35,12 @@
             body: ['Inter', 'system-ui', 'sans-serif'],
           },
           boxShadow: {
-            cyan: '0 20px 60px -15px rgba(0, 229, 255, 0.4)',
+            brand: '0 20px 60px -15px rgba(255, 107, 0, 0.5)',
             red: '0 20px 60px -15px rgba(255, 23, 68, 0.35)',
             elevated: '0 30px 80px -30px rgba(0,0,0,0.95)',
           },
           backgroundImage: {
-            'gradient-cyan': 'linear-gradient(135deg, #00e5ff, #0099cc)',
+            'gradient-brand': 'linear-gradient(135deg, #FF6B00, #E65100)',
             'gradient-red': 'linear-gradient(135deg, #ff1744, #cc0033)',
             'gradient-hero': 'linear-gradient(180deg, rgba(8,8,10,0.1) 0%, rgba(8,8,10,0.92) 70%, #08080a 100%)',
           },
@@ -51,7 +53,7 @@
     body { background: #08080a; color: #fafafa; font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
     h1, h2, h3, h4 { font-family: 'Oswald', Impact, sans-serif; text-transform: uppercase; letter-spacing: 0.02em; }
     
-    /* Premium industrial hero background with cyberpunk vibes */
+    /* Premium industrial hero background */
     .hero-bg {
       background-image:
         linear-gradient(180deg, rgba(8,8,10,0.1) 0%, rgba(8,8,10,0.92) 70%, #08080a 100%),
@@ -64,14 +66,14 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at 30% 50%, rgba(0,229,255,0.06) 0%, transparent 60%),
+      background: radial-gradient(ellipse at 30% 50%, rgba(255,107,0,0.06) 0%, transparent 60%),
                   radial-gradient(ellipse at 70% 50%, rgba(255,23,68,0.05) 0%, transparent 60%);
       pointer-events: none;
     }
     .hero-bg > * { position: relative; z-index: 2; }
     
-    .text-gradient-cyan {
-      background: linear-gradient(135deg, #00e5ff, #0099cc);
+    .text-gradient-brand {
+      background: linear-gradient(135deg, #FF6B00, #E65100);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -82,26 +84,26 @@
       background-clip: text;
       color: transparent;
     }
-    .border-glow-cyan { box-shadow: 0 0 20px -5px rgba(0,229,255,0.2), inset 0 0 20px -5px rgba(0,229,255,0.05); }
+    .border-glow-brand { box-shadow: 0 0 20px -5px rgba(255,107,0,0.2), inset 0 0 20px -5px rgba(255,107,0,0.05); }
     .border-glow-red { box-shadow: 0 0 20px -5px rgba(255,23,68,0.2), inset 0 0 20px -5px rgba(255,23,68,0.05); }
     .card-hover { transition: all 0.3s cubic-bezier(0.2, 0, 0, 1); }
-    .card-hover:hover { transform: translateY(-8px) scale(1.01); border-color: #00e5ff; box-shadow: 0 20px 50px -20px rgba(0,229,255,0.3); }
-    .btn-cyan { background: linear-gradient(135deg, #00e5ff, #0099cc); box-shadow: 0 8px 30px -10px rgba(0,229,255,0.5); transition: all 0.2s; }
-    .btn-cyan:hover { transform: scale(1.03); box-shadow: 0 12px 40px -8px rgba(0,229,255,0.7); }
+    .card-hover:hover { transform: translateY(-8px) scale(1.01); border-color: #FF6B00; box-shadow: 0 20px 50px -20px rgba(255,107,0,0.3); }
+    .btn-brand { background: linear-gradient(135deg, #FF6B00, #E65100); box-shadow: 0 8px 30px -10px rgba(255,107,0,0.5); transition: all 0.2s; }
+    .btn-brand:hover { transform: scale(1.03); box-shadow: 0 12px 40px -8px rgba(255,107,0,0.7); }
     .btn-red { background: linear-gradient(135deg, #ff1744, #cc0033); box-shadow: 0 8px 30px -10px rgba(255,23,68,0.45); transition: all 0.2s; }
     .btn-red:hover { transform: scale(1.03); box-shadow: 0 12px 40px -8px rgba(255,23,68,0.65); }
-    .btn-outline-cyan { border: 1.5px solid #00e5ff; color: #fafafa; transition: all 0.2s; }
-    .btn-outline-cyan:hover { background: #00e5ff; color: #08080a; }
+    .btn-outline-brand { border: 1.5px solid #FF6B00; color: #fafafa; transition: all 0.2s; }
+    .btn-outline-brand:hover { background: #FF6B00; color: #08080a; }
     .star-gold { color: #f5b800; }
-    .bg-cyan-soft { background: rgba(0, 229, 255, 0.06); }
+    .bg-brand-soft { background: rgba(255, 107, 0, 0.06); }
     .bg-red-soft { background: rgba(255, 23, 68, 0.06); }
-    .border-cyan-soft { border-color: rgba(0, 229, 255, 0.2); }
+    .border-brand-soft { border-color: rgba(255, 107, 0, 0.2); }
     .border-red-soft { border-color: rgba(255, 23, 68, 0.2); }
     .pulse-ring { animation: pulse-ring 2s ease-out infinite; }
     @keyframes pulse-ring {
-      0% { box-shadow: 0 0 0 0 rgba(0, 229, 255, 0.5); }
-      80% { box-shadow: 0 0 0 12px rgba(0, 229, 255, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(0, 229, 255, 0); }
+      0% { box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.5); }
+      80% { box-shadow: 0 0 0 12px rgba(255, 107, 0, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 107, 0, 0); }
     }
     .map-container iframe {
       filter: grayscale(0.3) invert(0.05) contrast(1.05);
@@ -118,26 +120,26 @@
       transform: translateY(0);
       pointer-events: auto;
     }
-    .ribbon-cyan {
-      background: linear-gradient(135deg, #00e5ff, #0099cc);
+    .ribbon-brand {
+      background: linear-gradient(135deg, #FF6B00, #E65100);
       clip-path: polygon(0 0, 100% 0, 90% 100%, 10% 100%);
-      box-shadow: 0 0 30px -5px rgba(0,229,255,0.3);
+      box-shadow: 0 0 30px -5px rgba(255,107,0,0.3);
     }
     .hero-badge {
-      background: rgba(0, 229, 255, 0.08);
+      background: rgba(255, 107, 0, 0.08);
       backdrop-filter: blur(8px);
-      border: 1px solid rgba(0, 229, 255, 0.2);
+      border: 1px solid rgba(255, 107, 0, 0.2);
     }
     .glow-text {
-      text-shadow: 0 0 30px rgba(0, 229, 255, 0.12), 0 0 60px rgba(255, 23, 68, 0.06);
+      text-shadow: 0 0 30px rgba(255, 107, 0, 0.12), 0 0 60px rgba(255, 23, 68, 0.06);
     }
     .social-icon {
       transition: all 0.2s;
     }
     .social-icon:hover {
       transform: translateY(-2px) scale(1.05);
-      color: #00e5ff;
-      border-color: #00e5ff;
+      color: #FF6B00;
+      border-color: #FF6B00;
     }
     .social-icon-red:hover {
       color: #ff1744;
@@ -155,8 +157,8 @@
     }
     .form-input:focus {
       outline: none;
-      border-color: #00e5ff;
-      box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.15);
+      border-color: #FF6B00;
+      box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
     }
     .form-input::placeholder { color: #666; }
     .form-select {
@@ -175,8 +177,8 @@
     }
     .form-select:focus {
       outline: none;
-      border-color: #00e5ff;
-      box-shadow: 0 0 0 3px rgba(0, 229, 255, 0.15);
+      border-color: #FF6B00;
+      box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
     }
     .form-select option { background: #141418; }
     .glow-border-card {
@@ -187,37 +189,43 @@
       content: '';
       position: absolute;
       top: -2px; left: -2px; right: -2px; bottom: -2px;
-      background: linear-gradient(135deg, rgba(0,229,255,0.15), rgba(255,23,68,0.1), rgba(0,229,255,0.15));
+      background: linear-gradient(135deg, rgba(255,107,0,0.15), rgba(255,23,68,0.1), rgba(255,107,0,0.15));
       border-radius: 12px;
       z-index: -1;
       opacity: 0;
       transition: opacity 0.3s;
     }
     .glow-border-card:hover::before { opacity: 1; }
+    .logo-img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+    }
+    @media (max-width: 640px) {
+      .logo-img { height: 32px; }
+    }
   </style>
 </head>
 <body class="bg-bgDark text-white">
 
 <!-- Sticky Navbar -->
 <header class="sticky top-0 z-50 border-b border-borderDark/70 bg-bgDark/95 backdrop-blur-2xl">
-  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-2.5 sm:px-6">
     <a href="#top" class="flex items-center gap-2 shrink-0">
-      <span class="grid h-9 w-9 place-items-center rounded-md bg-gradient-cyan shadow-cyan">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/></svg>
-      </span>
-      <span class="font-display text-lg font-bold tracking-wider sm:text-xl">POWER <span class="text-gradient-cyan">FACTORY</span></span>
+      <img src="https://i.ibb.co/0yH8nLwx/logo.png" alt="POWER FACTORY GYM" class="logo-img" loading="lazy" onerror="this.style.display='none'" />
+      <span class="font-display text-lg font-bold tracking-wider sm:text-xl">POWER <span class="text-gradient-brand">FACTORY</span></span>
     </a>
 
     <div class="hidden md:flex items-center gap-4">
       <div class="flex items-center gap-2">
-        <a href="https://www.facebook.com/share/14imBeEQWry/" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon grid h-8 w-8 place-items-center rounded-md border border-borderDark bg-surface text-muted transition-all hover:border-cyan hover:text-cyan">
+        <a href="https://www.facebook.com/share/14imBeEQWry/" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon grid h-8 w-8 place-items-center rounded-md border border-borderDark bg-surface text-muted transition-all hover:border-brand hover:text-brand">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
         </a>
         <a href="https://www.instagram.com/powerfactorygymbhadreswar?igsh=OXZudDZ4aGNncnJz" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon social-icon-red grid h-8 w-8 place-items-center rounded-md border border-borderDark bg-surface text-muted transition-all hover:border-red hover:text-red">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
         </a>
       </div>
-      <a href="tel:+918334971970" class="btn-red inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-xs font-bold uppercase tracking-wider text-white shadow-red transition-all hover:scale-105 pulse-ring">
+      <a href="tel:+918334971970" class="btn-brand inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-xs font-bold uppercase tracking-wider text-white shadow-brand transition-all hover:scale-105 pulse-ring">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         Get Started
       </a>
@@ -225,11 +233,11 @@
 
     <!-- Mobile menu -->
     <div class="flex md:hidden items-center gap-2">
-      <a href="tel:+918334971970" class="btn-red inline-flex items-center gap-1 rounded-md px-3 py-2 text-[10px] font-bold uppercase tracking-wider text-white shadow-red transition-all hover:scale-105">
+      <a href="tel:+918334971970" class="btn-brand inline-flex items-center gap-1 rounded-md px-3 py-2 text-[10px] font-bold uppercase tracking-wider text-white shadow-brand transition-all hover:scale-105">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         Call
       </a>
-      <button id="mobileMenuBtn" class="grid h-9 w-9 place-items-center rounded-md border border-borderDark text-muted hover:text-cyan transition" aria-label="Menu">
+      <button id="mobileMenuBtn" class="grid h-9 w-9 place-items-center rounded-md border border-borderDark text-muted hover:text-brand transition" aria-label="Menu">
         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
       </button>
     </div>
@@ -238,13 +246,13 @@
   <!-- Mobile nav dropdown -->
   <div id="mobileNav" class="md:hidden hidden border-t border-borderDark bg-bgDark/95 px-4 py-4">
     <nav class="flex flex-col gap-3 text-sm font-medium text-muted">
-      <a href="#top" class="hover:text-cyan transition py-1">Home</a>
-      <a href="#services" class="hover:text-cyan transition py-1">Services</a>
-      <a href="#pricing" class="hover:text-cyan transition py-1">Pricing</a>
-      <a href="#contact" class="hover:text-cyan transition py-1">Contact</a>
+      <a href="#top" class="hover:text-brand transition py-1">Home</a>
+      <a href="#services" class="hover:text-brand transition py-1">Services</a>
+      <a href="#pricing" class="hover:text-brand transition py-1">Pricing</a>
+      <a href="#contact" class="hover:text-brand transition py-1">Contact</a>
     </nav>
     <div class="flex gap-3 mt-3 pt-3 border-t border-borderDark">
-      <a href="https://www.facebook.com/share/14imBeEQWry/" target="_blank" rel="noopener" class="text-muted hover:text-cyan transition"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      <a href="https://www.facebook.com/share/14imBeEQWry/" target="_blank" rel="noopener" class="text-muted hover:text-brand transition"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
       <a href="https://www.instagram.com/powerfactorygymbhadreswar?igsh=OXZudDZ4aGNncnJz" target="_blank" rel="noopener" class="text-muted hover:text-red transition"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
     </div>
   </div>
@@ -254,12 +262,12 @@
   <!-- Hero Section -->
   <section id="top" class="hero-bg relative isolate overflow-hidden min-h-[90vh]">
     <div class="mx-auto flex min-h-[90vh] max-w-6xl flex-col justify-center px-4 py-20 sm:px-6 sm:py-28">
-      <div class="inline-flex w-fit items-center gap-2 rounded-full border border-cyan/40 bg-cyan-soft px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-cyan backdrop-blur-sm">
-        <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-cyan"></span>
+      <div class="inline-flex w-fit items-center gap-2 rounded-full border border-brand/40 bg-brand-soft px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-brand backdrop-blur-sm">
+        <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-brand"></span>
         INDUSTRIAL STRENGTH · BHADRESWAR
       </div>
       <h1 class="glow-text mt-5 max-w-3xl text-4xl font-bold leading-[1.05] sm:text-6xl md:text-7xl">
-        Manufacture Your <span class="text-gradient-cyan">Strength</span> at POWER FACTORY GYM Bhadreswar
+        Manufacture Your <span class="text-gradient-brand">Strength</span> at POWER FACTORY GYM Bhadreswar
       </h1>
       <p class="mt-4 max-w-xl text-base text-muted sm:text-lg">
         Industrial-grade training. Cyberpunk vibes. Real results. Join Bhadreswar's most futuristic fitness destination.
@@ -272,23 +280,23 @@
         </div>
         <span class="text-sm text-muted">· Top-Rated Fitness Factory with Verified Reviews</span>
         <span class="hidden sm:inline-block h-4 w-px bg-borderDark"></span>
-        <span class="text-xs font-medium uppercase tracking-wider text-cyan">⚡ Factory Approved</span>
+        <span class="text-xs font-medium uppercase tracking-wider text-brand">⚡ Factory Approved</span>
       </div>
 
       <!-- Landmark Highlight Badge -->
       <div class="mt-4 flex flex-wrap gap-3">
-        <div class="hero-badge inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-cyan border border-cyan/20">
+        <div class="hero-badge inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-brand border border-brand/20">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
           Located Above Amantran Cake Shop · Near Mrityunjoy Sweets
         </div>
       </div>
 
       <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-        <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20claim%20my%20free%201-day%20trial." target="_blank" rel="noopener" class="btn-cyan inline-flex items-center justify-center gap-2 rounded-md px-7 py-4 text-sm font-bold uppercase tracking-wider text-white shadow-cyan transition-all hover:scale-105 pulse-ring">
+        <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20claim%20my%20free%201-day%20trial." target="_blank" rel="noopener" class="btn-brand inline-flex items-center justify-center gap-2 rounded-md px-7 py-4 text-sm font-bold uppercase tracking-wider text-white shadow-brand transition-all hover:scale-105 pulse-ring">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
           Claim Your Free 1-Day Trial
         </a>
-        <a href="tel:+918334971970" class="btn-outline-cyan inline-flex items-center justify-center gap-2 rounded-md px-6 py-4 text-sm font-bold uppercase tracking-wider">
+        <a href="tel:+918334971970" class="btn-outline-brand inline-flex items-center justify-center gap-2 rounded-md px-6 py-4 text-sm font-bold uppercase tracking-wider">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           083349 71970
         </a>
@@ -300,37 +308,37 @@
   <section id="services" class="border-t border-borderDark/60 bg-bgDark py-20 sm:py-28">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <div class="max-w-2xl">
-        <p class="text-xs font-bold uppercase tracking-[0.25em] text-cyan">Factory Amenities</p>
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand">Factory Amenities</p>
         <h2 class="mt-3 text-3xl font-bold sm:text-5xl">Engineered for performance.</h2>
       </div>
       <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-cyan">
-          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-cyan opacity-0 transition-opacity group-hover:opacity-100"></div>
-          <div class="grid h-12 w-12 place-items-center rounded-lg bg-cyan/10 text-cyan ring-1 ring-cyan/30">
+        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-brand">
+          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-brand opacity-0 transition-opacity group-hover:opacity-100"></div>
+          <div class="grid h-12 w-12 place-items-center rounded-lg bg-brand/10 text-brand ring-1 ring-brand/30">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
           <h3 class="mt-5 text-xl font-bold">Certified Industry Trainers</h3>
           <p class="mt-2 text-sm leading-relaxed text-muted">Expert coaches in strength, hypertrophy & fat loss science.</p>
         </div>
-        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-cyan">
-          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-cyan opacity-0 transition-opacity group-hover:opacity-100"></div>
-          <div class="grid h-12 w-12 place-items-center rounded-lg bg-cyan/10 text-cyan ring-1 ring-cyan/30">
+        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-brand">
+          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-brand opacity-0 transition-opacity group-hover:opacity-100"></div>
+          <div class="grid h-12 w-12 place-items-center rounded-lg bg-brand/10 text-brand ring-1 ring-brand/30">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/></svg>
           </div>
           <h3 class="mt-5 text-xl font-bold">Heavy-Duty Factory Machinery</h3>
           <p class="mt-2 text-sm leading-relaxed text-muted">Commercial-grade racks, plate-loaded stations & industrial gear.</p>
         </div>
-        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-cyan">
-          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-cyan opacity-0 transition-opacity group-hover:opacity-100"></div>
-          <div class="grid h-12 w-12 place-items-center rounded-lg bg-cyan/10 text-cyan ring-1 ring-cyan/30">
+        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-brand">
+          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-brand opacity-0 transition-opacity group-hover:opacity-100"></div>
+          <div class="grid h-12 w-12 place-items-center rounded-lg bg-brand/10 text-brand ring-1 ring-brand/30">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9-4-18-3 9H2"/></svg>
           </div>
           <h3 class="mt-5 text-xl font-bold">Advanced Cardio & Conditioning</h3>
           <p class="mt-2 text-sm leading-relaxed text-muted">Treadmills, cycles, rowers & elliptical machines.</p>
         </div>
-        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-cyan">
-          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-cyan opacity-0 transition-opacity group-hover:opacity-100"></div>
-          <div class="grid h-12 w-12 place-items-center rounded-lg bg-cyan/10 text-cyan ring-1 ring-cyan/30">
+        <div class="glow-border-card card-hover group relative overflow-hidden rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-brand">
+          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-brand opacity-0 transition-opacity group-hover:opacity-100"></div>
+          <div class="grid h-12 w-12 place-items-center rounded-lg bg-brand/10 text-brand ring-1 ring-brand/30">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
           </div>
           <h3 class="mt-5 text-xl font-bold">Flexible Operating Timings</h3>
@@ -344,47 +352,47 @@
   <section id="pricing" class="border-t border-borderDark/60 bg-surface py-20 sm:py-28">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <div class="max-w-2xl">
-        <p class="text-xs font-bold uppercase tracking-[0.25em] text-cyan">Membership Plans</p>
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand">Membership Plans</p>
         <h2 class="mt-3 text-3xl font-bold sm:text-5xl">Choose your power plan.</h2>
         <p class="mt-4 text-sm text-muted sm:text-base">No hidden fees. Flexible terms.</p>
       </div>
       <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         <!-- Monthly -->
-        <div class="card-hover flex flex-col rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-cyan hover:shadow-cyan">
+        <div class="card-hover flex flex-col rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-brand hover:shadow-brand">
           <div class="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">Flexible</div>
           <h3 class="mt-2 text-2xl font-bold">Monthly</h3>
-          <div class="mt-4 flex items-baseline gap-1"><span class="text-xl font-bold text-cyan">₹</span><span class="text-5xl font-bold">1,500</span><span class="text-sm text-muted">/ month</span></div>
+          <div class="mt-4 flex items-baseline gap-1"><span class="text-xl font-bold text-brand">₹</span><span class="text-5xl font-bold">1,500</span><span class="text-sm text-muted">/ month</span></div>
           <ul class="mt-6 space-y-3">
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Full gym access</span></li>
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Locker facility</span></li>
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>1 free induction session</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Full gym access</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Locker facility</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>1 free induction session</span></li>
           </ul>
-          <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20enroll%20in%20the%20Monthly%20plan." target="_blank" rel="noopener" class="mt-8 btn-outline-cyan inline-flex items-center justify-center rounded-md px-4 py-3 text-xs font-bold uppercase tracking-wider">Join Monthly</a>
+          <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20enroll%20in%20the%20Monthly%20plan." target="_blank" rel="noopener" class="mt-8 btn-outline-brand inline-flex items-center justify-center rounded-md px-4 py-3 text-xs font-bold uppercase tracking-wider">Join Monthly</a>
         </div>
         <!-- Quarterly -->
-        <div class="card-hover flex flex-col rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-cyan hover:shadow-cyan">
+        <div class="card-hover flex flex-col rounded-xl border border-borderDark bg-card p-7 transition-all hover:border-brand hover:shadow-brand">
           <div class="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">🔥 Save ₹900</div>
           <h3 class="mt-2 text-2xl font-bold">Quarterly</h3>
-          <div class="mt-4 flex items-baseline gap-1"><span class="text-xl font-bold text-cyan">₹</span><span class="text-5xl font-bold">3,600</span><span class="text-sm text-muted">/ 3 months</span></div>
+          <div class="mt-4 flex items-baseline gap-1"><span class="text-xl font-bold text-brand">₹</span><span class="text-5xl font-bold">3,600</span><span class="text-sm text-muted">/ 3 months</span></div>
           <ul class="mt-6 space-y-3">
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Everything in Monthly</span></li>
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Diet consultation</span></li>
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Save ₹900 vs monthly</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Everything in Monthly</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Diet consultation</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Save ₹900 vs monthly</span></li>
           </ul>
-          <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20enroll%20in%20the%20Quarterly%20plan." target="_blank" rel="noopener" class="mt-8 btn-cyan inline-flex items-center justify-center rounded-md px-4 py-3 text-xs font-bold uppercase tracking-wider text-white">Join Quarterly</a>
+          <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20enroll%20in%20the%20Quarterly%20plan." target="_blank" rel="noopener" class="mt-8 btn-brand inline-flex items-center justify-center rounded-md px-4 py-3 text-xs font-bold uppercase tracking-wider text-white">Join Quarterly</a>
         </div>
         <!-- Annual (Most Popular) -->
-        <div class="card-hover relative flex flex-col rounded-xl border-2 border-cyan bg-card p-7 shadow-cyan transition-all hover:shadow-2xl">
-          <div class="ribbon-cyan absolute -right-px top-5 px-4 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Most Popular</div>
+        <div class="card-hover relative flex flex-col rounded-xl border-2 border-brand bg-card p-7 shadow-brand transition-all hover:shadow-2xl">
+          <div class="ribbon-brand absolute -right-px top-5 px-4 py-1 text-[10px] font-bold uppercase tracking-wider text-white">Most Popular</div>
           <div class="text-[10px] font-bold uppercase tracking-[0.2em] text-muted">⭐ Ultimate</div>
           <h3 class="mt-2 text-2xl font-bold">Annual</h3>
-          <div class="mt-4 flex items-baseline gap-1"><span class="text-xl font-bold text-cyan">₹</span><span class="text-5xl font-bold">11,500</span><span class="text-sm text-muted">/ year</span></div>
+          <div class="mt-4 flex items-baseline gap-1"><span class="text-xl font-bold text-brand">₹</span><span class="text-5xl font-bold">11,500</span><span class="text-sm text-muted">/ year</span></div>
           <ul class="mt-6 space-y-3">
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Everything in Quarterly</span></li>
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Free supplement kit</span></li>
-            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Personal training review</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Everything in Quarterly</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Free supplement kit</span></li>
+            <li class="flex items-start gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Personal training review</span></li>
           </ul>
-          <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20enroll%20in%20the%20Annual%20plan." target="_blank" rel="noopener" class="mt-8 btn-cyan inline-flex items-center justify-center rounded-md px-4 py-3 text-xs font-bold uppercase tracking-wider text-white">Join Annual</a>
+          <a href="https://wa.me/918334971970?text=Hi%20POWER%20FACTORY%20GYM%2C%20I%20want%20to%20enroll%20in%20the%20Annual%20plan." target="_blank" rel="noopener" class="mt-8 btn-brand inline-flex items-center justify-center rounded-md px-4 py-3 text-xs font-bold uppercase tracking-wider text-white">Join Annual</a>
         </div>
       </div>
     </div>
@@ -394,11 +402,11 @@
   <section id="booking" class="border-t border-borderDark/60 bg-bgDark py-20 sm:py-28">
     <div class="mx-auto max-w-4xl px-4 sm:px-6">
       <div class="max-w-2xl">
-        <p class="text-xs font-bold uppercase tracking-[0.25em] text-cyan">Quick Booking</p>
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand">Quick Booking</p>
         <h2 class="mt-3 text-3xl font-bold sm:text-5xl">Start Your Factory Training</h2>
         <p class="mt-4 text-sm text-muted sm:text-base">Fill in your details and we'll get back to you within 24 hours.</p>
       </div>
-      <div class="mt-8 rounded-xl border border-borderDark bg-card p-6 sm:p-8 border-glow-cyan">
+      <div class="mt-8 rounded-xl border border-borderDark bg-card p-6 sm:p-8 border-glow-brand">
         <form id="leadForm" class="grid gap-5 sm:grid-cols-2">
           <div class="sm:col-span-2">
             <label for="leadName" class="text-sm font-medium text-muted block mb-1.5">Full Name *</label>
@@ -418,11 +426,11 @@
             </select>
           </div>
           <div class="sm:col-span-2 flex flex-col sm:flex-row gap-3 mt-2">
-            <button type="submit" class="btn-cyan inline-flex items-center justify-center gap-2 rounded-md px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-cyan transition-all hover:scale-105">
+            <button type="submit" class="btn-brand inline-flex items-center justify-center gap-2 rounded-md px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-brand transition-all hover:scale-105">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4z"/></svg>
               Submit Inquiry
             </button>
-            <button type="reset" class="btn-outline-cyan inline-flex items-center justify-center gap-2 rounded-md px-6 py-3.5 text-sm font-bold uppercase tracking-wider">Clear</button>
+            <button type="reset" class="btn-outline-brand inline-flex items-center justify-center gap-2 rounded-md px-6 py-3.5 text-sm font-bold uppercase tracking-wider">Clear</button>
           </div>
           <div id="formStatus" class="sm:col-span-2 text-sm font-medium mt-1 hidden"></div>
         </form>
@@ -437,14 +445,12 @@
     <div class="grid gap-10 md:grid-cols-3">
       <div>
         <div class="flex items-center gap-2">
-          <span class="grid h-9 w-9 place-items-center rounded-md bg-gradient-cyan">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/></svg>
-          </span>
-          <span class="font-display text-xl font-bold tracking-wider">POWER <span class="text-gradient-cyan">FACTORY</span></span>
+          <img src="https://i.ibb.co/0yH8nLwx/logo.png" alt="POWER FACTORY GYM" class="logo-img" loading="lazy" onerror="this.style.display='none'" />
+          <span class="font-display text-xl font-bold tracking-wider">POWER <span class="text-gradient-brand">FACTORY</span></span>
         </div>
         <p class="mt-4 text-sm leading-relaxed text-muted">Bhadreswar's futuristic fitness destination. 4.8★ rated.</p>
         <div class="mt-5 flex gap-2">
-          <a href="https://www.facebook.com/share/14imBeEQWry/" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon grid h-10 w-10 place-items-center rounded-md border border-borderDark bg-card text-muted transition-all hover:border-cyan hover:text-cyan">
+          <a href="https://www.facebook.com/share/14imBeEQWry/" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon grid h-10 w-10 place-items-center rounded-md border border-borderDark bg-card text-muted transition-all hover:border-brand hover:text-brand">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
           </a>
           <a href="https://www.instagram.com/powerfactorygymbhadreswar?igsh=OXZudDZ4aGNncnJz" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon social-icon-red grid h-10 w-10 place-items-center rounded-md border border-borderDark bg-card text-muted transition-all hover:border-red hover:text-red">
@@ -457,36 +463,36 @@
       </div>
 
       <div>
-        <h4 class="text-sm font-bold uppercase tracking-wider text-cyan">Visit Us</h4>
+        <h4 class="text-sm font-bold uppercase tracking-wider text-brand">Visit Us</h4>
         <div class="mt-4 flex items-start gap-3 text-sm text-muted">
-          <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
           <span>Bhadreswar Station Road, near Mrityunjoy Sweets, above Amantran Cake Shop, Government Colony, Bhadreswar, WB 712124</span>
         </div>
-        <a href="tel:+918334971970" class="mt-3 flex items-start gap-3 text-sm text-muted transition-colors hover:text-cyan">
-          <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <a href="tel:+918334971970" class="mt-3 flex items-start gap-3 text-sm text-muted transition-colors hover:text-brand">
+          <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           <span>083349 71970</span>
         </a>
-        <a href="mailto:ajjaynayak@gmail.com" class="mt-2 flex items-start gap-3 text-sm text-muted transition-colors hover:text-cyan">
-          <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:ajjaynayak@gmail.com" class="mt-2 flex items-start gap-3 text-sm text-muted transition-colors hover:text-brand">
+          <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           <span>ajjaynayak@gmail.com</span>
         </a>
       </div>
 
       <div>
-        <h4 class="text-sm font-bold uppercase tracking-wider text-cyan">Hours</h4>
+        <h4 class="text-sm font-bold uppercase tracking-wider text-brand">Hours</h4>
         <ul class="mt-4 space-y-2 text-sm text-muted">
           <li class="flex justify-between gap-4"><span>Mon – Sat</span><span class="text-white">5:00 AM – 10:00 PM</span></li>
           <li class="flex justify-between gap-4"><span>Sunday</span><span class="text-white">6:00 AM – 12:00 PM</span></li>
         </ul>
         <div class="mt-4 text-xs text-muted">
-          <span class="inline-block rounded-full bg-cyan-soft px-3 py-1 text-cyan border border-cyan/20">🏭 Manufacture Your Strength</span>
+          <span class="inline-block rounded-full bg-brand-soft px-3 py-1 text-brand border border-brand/20">🏭 Manufacture Your Strength</span>
         </div>
       </div>
     </div>
 
     <!-- Google Map -->
     <div class="mt-12 border-t border-borderDark pt-8">
-      <h4 class="text-sm font-bold uppercase tracking-wider text-cyan mb-4">Find Us on Map</h4>
+      <h4 class="text-sm font-bold uppercase tracking-wider text-brand mb-4">Find Us on Map</h4>
       <div class="map-container overflow-hidden rounded-xl border border-borderDark shadow-elevated">
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.3083284883187!2d88.327073!3d22.669958!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89e8b5e8b5e8b%3A0x8b5e8b5e8b5e8b5e!2sBhadreswar%20Station%20Road%2C%20Government%20Colony%2C%20Bhadreswar%2C%20West%20Bengal%20712124!5e0!3m2!1sen!2sin!4v1700000000000"
@@ -500,9 +506,9 @@
         ></iframe>
       </div>
       <div class="mt-3 flex flex-wrap items-center gap-2 text-xs text-muted">
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
         <span>Bhadreswar Station Road, Government Colony, Bhadreswar, WB 712124</span>
-        <a href="https://www.google.com/maps/dir/?api=1&destination=Bhadreswar+Station+Road+Government+Colony+Bhadreswar+West+Bengal+712124" target="_blank" rel="noopener" class="text-cyan hover:underline ml-auto font-semibold text-xs">Get Directions →</a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Bhadreswar+Station+Road+Government+Colony+Bhadreswar+West+Bengal+712124" target="_blank" rel="noopener" class="text-brand hover:underline ml-auto font-semibold text-xs">Get Directions →</a>
       </div>
     </div>
 
@@ -514,7 +520,7 @@
 </footer>
 
 <!-- Scroll to Top -->
-<button id="scrollTopBtn" class="scroll-top fixed bottom-24 right-4 z-40 grid h-12 w-12 place-items-center rounded-full bg-cyan text-white shadow-cyan transition-all hover:scale-110 sm:bottom-28 sm:right-6" aria-label="Scroll to top">
+<button id="scrollTopBtn" class="scroll-top fixed bottom-24 right-4 z-40 grid h-12 w-12 place-items-center rounded-full bg-brand text-white shadow-brand transition-all hover:scale-110 sm:bottom-28 sm:right-6" aria-label="Scroll to top">
   <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
 </button>
 
@@ -581,7 +587,7 @@
     const whatsappUrl = `https://wa.me/918334971970?text=${message}`;
     
     // Show success message
-    formStatus.className = 'sm:col-span-2 text-sm font-medium mt-1 text-cyan';
+    formStatus.className = 'sm:col-span-2 text-sm font-medium mt-1 text-brand';
     formStatus.textContent = '✅ Thank you! You will be redirected to WhatsApp to complete your inquiry.';
     formStatus.classList.remove('hidden');
 
